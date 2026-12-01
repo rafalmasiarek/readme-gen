@@ -1,8 +1,16 @@
 # READMEgen
+
+
 [![README.md.template](https://img.shields.io/github/v/release/rafalmasiarek/readme-gen?filter=!cli-*&sort=semver&label=template)](https://github.com/rafalmasiarek/readme-gen/releases)
 [![readmegen-cli](https://img.shields.io/github/v/release/rafalmasiarek/readme-gen?filter=cli-*&sort=semver&label=cli)](https://github.com/rafalmasiarek/readme-gen/releases)
 
+
+
 ![READMEgen](assets/readmegen-logo.png)
+
+
+
+
 ## About
 
 READMEgen is a small README generation standard based on [gomplate][1].
@@ -31,7 +39,12 @@ Idea was *taken* from [cloudposse][3] and them [build-harness][4].
 
 
 
+
+
+
+
 ## License
+
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 ```text
@@ -48,10 +61,16 @@ but WITHOUT ANY WARRANTY.
 
 Source: https://opensource.org/license/gpl-3-0/
 ```
+
+
 See [LICENSE](LICENSE) for full details.
+
+
 ## Authors
 
 - Rafał Masiarek | [website](https://masiarek.pl) | [email](mailto:rafal@masiarek.pl) | [github](https://github.com/rafalmasiarek)
+
+
 
 
 <!-- references -->
